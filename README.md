@@ -145,6 +145,7 @@
 ## Sorting
 |  |
 | ------- |
+| [0015-3sum](https://github.com/Hemendra-Pratap/Leetcode-Practice/tree/master/0015-3sum) |
 | [0169-majority-element](https://github.com/Hemendra-Pratap/Leetcode-Practice/tree/master/0169-majority-element) |
 | [0242-valid-anagram](https://github.com/Hemendra-Pratap/Leetcode-Practice/tree/master/0242-valid-anagram) |
 | [0347-top-k-frequent-elements](https://github.com/Hemendra-Pratap/Leetcode-Practice/tree/master/0347-top-k-frequent-elements) |
@@ -165,6 +166,7 @@
 | ------- |
 | [0001-two-sum](https://github.com/Hemendra-Pratap/Leetcode-Practice/tree/main/0001-two-sum/) | Easy |
 | [0004-median-of-two-sorted-arrays](https://github.com/Hemendra-Pratap/Leetcode-Practice/tree/main/0004-median-of-two-sorted-arrays/) | Hard |
+| [0015-3sum](https://github.com/Hemendra-Pratap/Leetcode-Practice/tree/master/0015-3sum) |
 | [0033-search-in-rotated-sorted-array](https://github.com/Hemendra-Pratap/Leetcode-Practice/tree/master/0033-search-in-rotated-sorted-array) |
 | [0042-trapping-rain-water](https://github.com/Hemendra-Pratap/Leetcode-Practice/tree/main/0042-trapping-rain-water/) | Hard |
 | [0046-permutations](https://github.com/Hemendra-Pratap/Leetcode-Practice/tree/master/0046-permutations) |
@@ -210,6 +212,7 @@
 ## Two Pointers
 |  |
 | ------- |
+| [0015-3sum](https://github.com/Hemendra-Pratap/Leetcode-Practice/tree/master/0015-3sum) |
 | [0019-remove-nth-node-from-end-of-list](https://github.com/Hemendra-Pratap/Leetcode-Practice/tree/main/0019-remove-nth-node-from-end-of-list/) | Medium |
 | [0042-trapping-rain-water](https://github.com/Hemendra-Pratap/Leetcode-Practice/tree/main/0042-trapping-rain-water/) | Hard |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/Hemendra-Pratap/Leetcode-Practice/tree/master/0167-two-sum-ii-input-array-is-sorted) |
