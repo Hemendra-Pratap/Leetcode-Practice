@@ -146,6 +146,7 @@
 |  |
 | ------- |
 | [0015-3sum](https://github.com/Hemendra-Pratap/Leetcode-Practice/tree/master/0015-3sum) |
+| [0075-sort-colors](https://github.com/Hemendra-Pratap/Leetcode-Practice/tree/master/0075-sort-colors) |
 | [0169-majority-element](https://github.com/Hemendra-Pratap/Leetcode-Practice/tree/master/0169-majority-element) |
 | [0242-valid-anagram](https://github.com/Hemendra-Pratap/Leetcode-Practice/tree/master/0242-valid-anagram) |
 | [0347-top-k-frequent-elements](https://github.com/Hemendra-Pratap/Leetcode-Practice/tree/master/0347-top-k-frequent-elements) |
@@ -170,6 +171,7 @@
 | [0033-search-in-rotated-sorted-array](https://github.com/Hemendra-Pratap/Leetcode-Practice/tree/master/0033-search-in-rotated-sorted-array) |
 | [0042-trapping-rain-water](https://github.com/Hemendra-Pratap/Leetcode-Practice/tree/main/0042-trapping-rain-water/) | Hard |
 | [0046-permutations](https://github.com/Hemendra-Pratap/Leetcode-Practice/tree/master/0046-permutations) |
+| [0075-sort-colors](https://github.com/Hemendra-Pratap/Leetcode-Practice/tree/master/0075-sort-colors) |
 | [0078-subsets](https://github.com/Hemendra-Pratap/Leetcode-Practice/tree/master/0078-subsets) |
 | [0108-convert-sorted-array-to-binary-search-tree](https://github.com/Hemendra-Pratap/Leetcode-Practice/tree/main/0108-convert-sorted-array-to-binary-search-tree/) | Easy |
 | [0154-find-minimum-in-rotated-sorted-array-ii](https://github.com/Hemendra-Pratap/Leetcode-Practice/tree/main/0154-find-minimum-in-rotated-sorted-array-ii/) | Hard |
@@ -216,6 +218,7 @@
 | [0015-3sum](https://github.com/Hemendra-Pratap/Leetcode-Practice/tree/master/0015-3sum) |
 | [0019-remove-nth-node-from-end-of-list](https://github.com/Hemendra-Pratap/Leetcode-Practice/tree/main/0019-remove-nth-node-from-end-of-list/) | Medium |
 | [0042-trapping-rain-water](https://github.com/Hemendra-Pratap/Leetcode-Practice/tree/main/0042-trapping-rain-water/) | Hard |
+| [0075-sort-colors](https://github.com/Hemendra-Pratap/Leetcode-Practice/tree/master/0075-sort-colors) |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/Hemendra-Pratap/Leetcode-Practice/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 | [0392-is-subsequence](https://github.com/Hemendra-Pratap/Leetcode-Practice/tree/master/0392-is-subsequence) |
 | [0658-find-k-closest-elements](https://github.com/Hemendra-Pratap/Leetcode-Practice/tree/main/0658-find-k-closest-elements/) | Medium |
@@ -471,4 +474,12 @@
 |  |
 | ------- |
 | [0347-top-k-frequent-elements](https://github.com/Hemendra-Pratap/Leetcode-Practice/tree/master/0347-top-k-frequent-elements) |
+## Quicksort
+|  |
+| ------- |
+| [0075-sort-colors](https://github.com/Hemendra-Pratap/Leetcode-Practice/tree/master/0075-sort-colors) |
+## Bubble Sort
+|  |
+| ------- |
+| [0075-sort-colors](https://github.com/Hemendra-Pratap/Leetcode-Practice/tree/master/0075-sort-colors) |
 <!---LeetCode Topics End-->
