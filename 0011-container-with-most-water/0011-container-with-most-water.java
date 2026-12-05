@@ -6,10 +6,15 @@ class Solution {
         while(left < right){
             // minimum hight 
             int min_height = Math.min(nums[left], nums[right]);
-            int weight = right-left;
-            int area = min_height * weight;
+
+            // width 
+            int width = right-left;
+
+            // Max area 
+            int area = min_height * width;
             maxArea = Math.max(maxArea, area);
 
+            // jo chota h usse aage bhadenge bade ki khoj me 
             if(nums[left] < nums[right]) left++;
             else right--;
         }
