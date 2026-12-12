@@ -17,6 +17,7 @@
 //         return max;
 //     }
 // }
+
 class Solution {
     public long maxProduct(int[] nums) {
         long max = Long.MIN_VALUE, smax = Long.MIN_VALUE;
@@ -38,11 +39,19 @@ class Solution {
             }
         }
 
-        long a = max * smax;
-        long b = min * smin;
-        long c = min * max;
+        long pmod = 100000L;
+        long nmod = -100000L;
+        long ans = 0;
 
-        return Math.max(Math.max(Math.abs(a), Math.abs(b)),
-                        Math.abs(c)) * 100000L;
+        ans = Math.max(ans, min * smin * pmod);
+        ans = Math.max(ans, min * smin * nmod);
+
+        ans = Math.max(ans, max * smax * pmod);
+        ans = Math.max(ans, max * smax * nmod);
+
+        ans = Math.max(ans, min * max * pmod);
+        ans = Math.max(ans, min * max * nmod);
+
+        return ans;
     }
 }
