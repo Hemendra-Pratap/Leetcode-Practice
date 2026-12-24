@@ -309,6 +309,7 @@
 | [0007-reverse-integer](https://github.com/Hemendra-Pratap/Leetcode-Practice/tree/main/0007-reverse-integer/) | Medium |
 | [0012-integer-to-roman](https://github.com/Hemendra-Pratap/Leetcode-Practice/tree/master/0012-integer-to-roman) |
 | [0089-gray-code](https://github.com/Hemendra-Pratap/Leetcode-Practice/tree/master/0089-gray-code) |
+| [0319-bulb-switcher](https://github.com/Hemendra-Pratap/Leetcode-Practice/tree/master/0319-bulb-switcher) |
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/Hemendra-Pratap/Leetcode-Practice/tree/master/0453-minimum-moves-to-equal-array-elements) |
 | [0836-rectangle-overlap](https://github.com/Hemendra-Pratap/Leetcode-Practice/tree/master/0836-rectangle-overlap) |
 | [1071-greatest-common-divisor-of-strings](https://github.com/Hemendra-Pratap/Leetcode-Practice/tree/main/1071-greatest-common-divisor-of-strings/) | Easy |
@@ -481,6 +482,7 @@
 ## Brainteaser
 |  |
 | ------- |
+| [0319-bulb-switcher](https://github.com/Hemendra-Pratap/Leetcode-Practice/tree/master/0319-bulb-switcher) |
 | [2396-strictly-palindromic-number](https://github.com/Hemendra-Pratap/Leetcode-Practice/tree/master/2396-strictly-palindromic-number) |
 ## Boyer–Moore Majority Vote Algorithm
 |  |
