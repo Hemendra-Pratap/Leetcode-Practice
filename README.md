@@ -40,6 +40,7 @@
 | [0199-binary-tree-right-side-view](https://github.com/Hemendra-Pratap/Leetcode-Practice/tree/main/0199-binary-tree-right-side-view/) | Medium |
 | [0515-find-largest-value-in-each-tree-row](https://github.com/Hemendra-Pratap/Leetcode-Practice/tree/main/0515-find-largest-value-in-each-tree-row/) | Medium |
 | [0530-minimum-absolute-difference-in-bst](https://github.com/Hemendra-Pratap/Leetcode-Practice/tree/main/0530-minimum-absolute-difference-in-bst/) | Easy |
+| [0672-bulb-switcher-ii](https://github.com/Hemendra-Pratap/Leetcode-Practice/tree/master/0672-bulb-switcher-ii) |
 | [0783-minimum-distance-between-bst-nodes](https://github.com/Hemendra-Pratap/Leetcode-Practice/tree/main/0783-minimum-distance-between-bst-nodes/) | Easy |
 | [0965-univalued-binary-tree](https://github.com/Hemendra-Pratap/Leetcode-Practice/tree/main/0965-univalued-binary-tree/) | Easy |
 | [2583-kth-largest-sum-in-a-binary-tree](https://github.com/Hemendra-Pratap/Leetcode-Practice/tree/main/2583-kth-largest-sum-in-a-binary-tree/) | Medium |
@@ -89,6 +90,7 @@
 | [0078-subsets](https://github.com/Hemendra-Pratap/Leetcode-Practice/tree/master/0078-subsets) |
 | [0089-gray-code](https://github.com/Hemendra-Pratap/Leetcode-Practice/tree/master/0089-gray-code) |
 | [0222-count-complete-tree-nodes](https://github.com/Hemendra-Pratap/Leetcode-Practice/tree/main/0222-count-complete-tree-nodes/) | Easy |
+| [0672-bulb-switcher-ii](https://github.com/Hemendra-Pratap/Leetcode-Practice/tree/master/0672-bulb-switcher-ii) |
 | [2897-apply-operations-on-array-to-maximize-sum-of-squares](https://github.com/Hemendra-Pratap/Leetcode-Practice/tree/master/2897-apply-operations-on-array-to-maximize-sum-of-squares) |
 | [3644-maximum-k-to-sort-a-permutation](https://github.com/Hemendra-Pratap/Leetcode-Practice/tree/master/3644-maximum-k-to-sort-a-permutation) |
 ## Depth-First Search
@@ -105,6 +107,7 @@
 | [0515-find-largest-value-in-each-tree-row](https://github.com/Hemendra-Pratap/Leetcode-Practice/tree/main/0515-find-largest-value-in-each-tree-row/) | Medium |
 | [0530-minimum-absolute-difference-in-bst](https://github.com/Hemendra-Pratap/Leetcode-Practice/tree/main/0530-minimum-absolute-difference-in-bst/) | Easy |
 | [0572-subtree-of-another-tree](https://github.com/Hemendra-Pratap/Leetcode-Practice/tree/main/0572-subtree-of-another-tree/) | Easy |
+| [0672-bulb-switcher-ii](https://github.com/Hemendra-Pratap/Leetcode-Practice/tree/master/0672-bulb-switcher-ii) |
 | [0783-minimum-distance-between-bst-nodes](https://github.com/Hemendra-Pratap/Leetcode-Practice/tree/main/0783-minimum-distance-between-bst-nodes/) | Easy |
 | [0965-univalued-binary-tree](https://github.com/Hemendra-Pratap/Leetcode-Practice/tree/main/0965-univalued-binary-tree/) | Easy |
 | [1305-all-elements-in-two-binary-search-trees](https://github.com/Hemendra-Pratap/Leetcode-Practice/tree/main/1305-all-elements-in-two-binary-search-trees/) | Medium |
@@ -311,6 +314,7 @@
 | [0089-gray-code](https://github.com/Hemendra-Pratap/Leetcode-Practice/tree/master/0089-gray-code) |
 | [0319-bulb-switcher](https://github.com/Hemendra-Pratap/Leetcode-Practice/tree/master/0319-bulb-switcher) |
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/Hemendra-Pratap/Leetcode-Practice/tree/master/0453-minimum-moves-to-equal-array-elements) |
+| [0672-bulb-switcher-ii](https://github.com/Hemendra-Pratap/Leetcode-Practice/tree/master/0672-bulb-switcher-ii) |
 | [0836-rectangle-overlap](https://github.com/Hemendra-Pratap/Leetcode-Practice/tree/master/0836-rectangle-overlap) |
 | [1071-greatest-common-divisor-of-strings](https://github.com/Hemendra-Pratap/Leetcode-Practice/tree/main/1071-greatest-common-divisor-of-strings/) | Easy |
 | [1492-the-kth-factor-of-n](https://github.com/Hemendra-Pratap/Leetcode-Practice/tree/main/1492-the-kth-factor-of-n/) | Medium |
