@@ -145,6 +145,7 @@
 | [3561-resulting-string-after-adjacent-removals](https://github.com/Hemendra-Pratap/Leetcode-Practice/tree/master/3561-resulting-string-after-adjacent-removals) |
 | [3760-maximum-substrings-with-distinct-start](https://github.com/Hemendra-Pratap/Leetcode-Practice/tree/master/3760-maximum-substrings-with-distinct-start) |
 | [3884-first-matching-character-from-both-ends](https://github.com/Hemendra-Pratap/Leetcode-Practice/tree/master/3884-first-matching-character-from-both-ends) |
+| [3894-traffic-signal-color](https://github.com/Hemendra-Pratap/Leetcode-Practice/tree/master/3894-traffic-signal-color) |
 ## Hash Function
 |  |
 | ------- |
@@ -333,6 +334,7 @@
 | [3736-minimum-moves-to-equal-array-elements-iii](https://github.com/Hemendra-Pratap/Leetcode-Practice/tree/master/3736-minimum-moves-to-equal-array-elements-iii) |
 | [3754-concatenate-non-zero-digits-and-multiply-by-sum-i](https://github.com/Hemendra-Pratap/Leetcode-Practice/tree/main/3754-concatenate-non-zero-digits-and-multiply-by-sum-i/) | Easy |
 | [3867-sum-of-gcd-of-formed-pairs](https://github.com/Hemendra-Pratap/Leetcode-Practice/tree/main/3867-sum-of-gcd-of-formed-pairs/) | Medium |
+| [3894-traffic-signal-color](https://github.com/Hemendra-Pratap/Leetcode-Practice/tree/master/3894-traffic-signal-color) |
 ## Backtracking
 |  |
 | ------- |
@@ -426,6 +428,7 @@
 | [3561-resulting-string-after-adjacent-removals](https://github.com/Hemendra-Pratap/Leetcode-Practice/tree/master/3561-resulting-string-after-adjacent-removals) |
 | [3842-toggle-light-bulbs](https://github.com/Hemendra-Pratap/Leetcode-Practice/tree/master/3842-toggle-light-bulbs) |
 | [3867-sum-of-gcd-of-formed-pairs](https://github.com/Hemendra-Pratap/Leetcode-Practice/tree/main/3867-sum-of-gcd-of-formed-pairs/) | Medium |
+| [3894-traffic-signal-color](https://github.com/Hemendra-Pratap/Leetcode-Practice/tree/master/3894-traffic-signal-color) |
 ## Prefix Sum
 |  |
 | ------- |
